@@ -8,6 +8,13 @@ The PLC results are checked against the MATLAB design from Project 1
 The program also has a measurement filter, auto/manual modes, alarms (high, high-high, sensor fault),
 a latching safety interlock, and a web operator screen.
 
+## PLC Architecture
+
+The following diagram illustrates the overall architecture of the
+CODESYS-based heat exchanger temperature control system.
+
+![PLC Architecture](plc_architecture.png)
+
 ## What is in this project
 
 | Part | What it does |
